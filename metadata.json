@@ -1,0 +1,5 @@
+{
+  "name": "YanayiApp",
+  "description": "A global weather dashboard to explore current conditions across cities worldwide.",
+  "requestFramePermissions": ["geolocation"]
+}
